@@ -36,10 +36,6 @@ Change `id` to `carlos`'s GUID → profit.
 - Practical fixes: Enforce that the requesting user == resource owner (or has explicit permission). Rate-limit GUID guesses as defense-in-depth.
 - Empathetic note: Devs think "long random ID = secure" all the time. Skepticism saves careers.
 
-## Screenshots
-![API Key Leak + GUID Tamper + Lab Solved](attach-your-screenshot-here.png)  
-*(Upload the fresh screenshot — shows /my-account with API key and Burp manipulation)*
-
 ## Final Thoughts
 Quick on the surface, profound underneath. IDORs remain top of OWASP because we keep trusting client parameters. Honor the classics — fix authorization properly.
 
